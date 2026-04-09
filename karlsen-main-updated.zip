@@ -1,0 +1,55 @@
+# Official Karlsen Coin Website — Updated Release
+
+This release contains the updated source code for the official Karlsen Network website, built with **Next.js 15** and **React 19**.
+
+---
+
+## 🆕 What's Updated
+
+- **Blog page** — new content and layout improvements
+- **Header** — updated navigation and styling
+- **Footer** — revised links and layout
+
+---
+
+## 📄 Pages Included
+
+| Page | Description |
+|------|-------------|
+| Home | Landing page with hero section |
+| Docs | Full technical documentation |
+| Karlsen Tutorial | Step-by-step beginner guide |
+| Karlsen vs Kaspa | Detailed comparison page |
+| Tokenomics | Token distribution and economics |
+| Roadmap | Project development timeline |
+| News | Latest announcements |
+| Blog | Community and dev blog |
+| Testnet | Testnet information and tools |
+| Top Wallets | Live top wallet explorer |
+| Karlsen Research | Research and whitepapers |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** Next.js 15.2.4 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion, Three.js (React Three Fiber)
+- **Charts:** Recharts, D3
+- **Particles:** tsParticles
+
+---
+
+## 📦 Installation
+
+```bash
+# Extract the zip and navigate into the folder
+cd karlsen-main
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+```
